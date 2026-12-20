@@ -1,0 +1,10 @@
+a2a-sdk[http-server]
+uvicorn
+httpx
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+python-dotenv
+openai
+streamlit
